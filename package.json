@@ -1,0 +1,36 @@
+{
+  "name": "plugin-doc-te-entity-index",
+  "version": "1.0.0",
+  "description": "Quartz 5 plugin: thu thập và index entity metadata từ frontmatter Obsidian cho Độc Tê Các",
+  "author": "Tê Ngưu <tegiacbanlinh@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "@quartz-community/types": ">=5.0.0"
+  },
+  "devDependencies": {
+    "@quartz-community/types": "^5.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "quartz": {
+    "category": ["transformer"],
+    "defaultOptions": {
+      "cloudinaryBase": "",
+      "includeDrafts": false
+    }
+  }
+}
